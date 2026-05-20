@@ -1,0 +1,286 @@
+[
+  {
+    "cnr_number": "KA-BG-01-000123-2023",
+    "court_name": "City Civil Court",
+    "court_complex": "Bengaluru City Civil Court Complex",
+    "judge_name": "Hon'ble Sri. S. Narayan",
+    "case_type": "OS",
+    "applicable_act": "Specific Relief Act, 1963",
+    "petitioner_name": "Venkatesh Murthy",
+    "respondent_name": "Suresh Kumar",
+    "filing_date": "14/03/2023",
+    "current_status": "DISPOSED",
+    "next_hearing_date": "",
+    "all_hearing_dates": [
+      "14/03/2023",
+      "10/07/2023",
+      "02/12/2023",
+      "18/04/2024",
+      "09/11/2024",
+      "15/02/2025",
+      "01/09/2025"
+    ],
+    "last_order_text": "Suit dismissed as compromised; parties recorded no restraint on alienation of the schedule property.",
+    "linked_cases": [
+      "KA-BG-01-000555-2024"
+    ],
+    "respondent_aliases": [
+      "Suresh K Kumar",
+      "Suresh"
+    ],
+    "petitioner_aliases": [
+      "Venkatesh M",
+      "Venkatesh"
+    ],
+    "district": "Bengaluru Urban",
+    "state": "Karnataka"
+  },
+  {
+    "cnr_number": "KA-MY-02-000877-2020",
+    "court_name": "District Court",
+    "court_complex": "Mysuru District Court",
+    "judge_name": "Smt. R. Hemalatha",
+    "case_type": "CS",
+    "applicable_act": "Transfer of Property Act, 1882",
+    "petitioner_name": "Lakshmi Devi",
+    "respondent_name": "State Bank of India",
+    "filing_date": "05/10/2020",
+    "current_status": "DISPOSED",
+    "next_hearing_date": "",
+    "all_hearing_dates": [
+      "05/10/2020",
+      "13/01/2021",
+      "22/06/2021",
+      "04/12/2021",
+      "28/03/2022",
+      "11/08/2022",
+      "19/01/2023",
+      "17/10/2023",
+      "08/05/2024",
+      "14/01/2025",
+      "20/11/2025"
+    ],
+    "last_order_text": "Suit disposed; bank claim satisfied and execution closed. No charge on property noted in this proceeding.",
+    "linked_cases": [],
+    "respondent_aliases": [
+      "SBI"
+    ],
+    "petitioner_aliases": [
+      "Smt Lakshmi D"
+    ],
+    "district": "Mysuru",
+    "state": "Karnataka"
+  },
+  {
+    "cnr_number": "KA-TK-01-000099-2022",
+    "court_name": "Senior Civil Judge Court",
+    "court_complex": "Tumakuru Court Complex",
+    "judge_name": "Sri. P. Raghavendra",
+    "case_type": "OS",
+    "applicable_act": "Hindu Succession Act, 1956",
+    "petitioner_name": "Priya Suresh",
+    "respondent_name": "Suresh Kumar",
+    "filing_date": "12-02-2022",
+    "current_status": "PENDING",
+    "next_hearing_date": "30-06-2026",
+    "all_hearing_dates": [
+      "12-02-2022",
+      "20-05-2022",
+      "07-09-2022",
+      "23-01-2023",
+      "10-07-2023",
+      "05-12-2023",
+      "18-04-2024",
+      "02-10-2024",
+      "11-03-2025",
+      "19-12-2025"
+    ],
+    "last_order_text": "Court directed parties to maintain status quo regarding joint family property. Partition claim by daughter to be adjudicated.",
+    "linked_cases": [],
+    "respondent_aliases": [
+      "Suresh K"
+    ],
+    "petitioner_aliases": [
+      "Priya"
+    ],
+    "district": "Tumakuru",
+    "state": "Karnataka"
+  },
+  {
+    "cnr_number": "KA-DW-01-000321-2019",
+    "court_name": "Civil Judge Court",
+    "court_complex": "Dharwad Court Complex",
+    "judge_name": "Sri. A. B. Kulkarni",
+    "case_type": "OS",
+    "applicable_act": "Indian Contract Act, 1872",
+    "petitioner_name": "Karnataka Bank",
+    "respondent_name": "Anand Reddy",
+    "filing_date": "19/08/2019",
+    "current_status": "DISPOSED",
+    "next_hearing_date": "",
+    "all_hearing_dates": [
+      "19/08/2019",
+      "11/12/2019",
+      "02/03/2020",
+      "17/07/2020",
+      "28/02/2021"
+    ],
+    "last_order_text": "Suit decreed; borrower directed to clear outstanding dues. Attachment lifted upon compliance.",
+    "linked_cases": [],
+    "respondent_aliases": [
+      "Anand R"
+    ],
+    "petitioner_aliases": [
+      "K'taka Bank"
+    ],
+    "district": "Dharwad",
+    "state": "Karnataka"
+  },
+  {
+    "cnr_number": "KA-BG-01-000777-2021",
+    "court_name": "High Court of Karnataka",
+    "court_complex": "High Court Building",
+    "judge_name": "Hon'ble Justice M. Prasad",
+    "case_type": "Writ Petition",
+    "applicable_act": "Constitution of India",
+    "petitioner_name": "Ramesh Gowda",
+    "respondent_name": "BBMP",
+    "filing_date": "07.06.2021",
+    "current_status": "DISPOSED",
+    "next_hearing_date": "",
+    "all_hearing_dates": [
+      "07.06.2021",
+      "22.07.2021",
+      "10.09.2021"
+    ],
+    "last_order_text": "Petition disposed; BBMP directed to consider khata transfer in accordance with law. No restraint on sale.",
+    "linked_cases": [],
+    "respondent_aliases": [],
+    "petitioner_aliases": [
+      "Ramesh G"
+    ],
+    "district": "Bengaluru Urban",
+    "state": "Karnataka"
+  },
+  {
+    "cnr_number": "KA-MA-01-000210-2023",
+    "court_name": "Civil Judge Court",
+    "court_complex": "Mandya Court Complex",
+    "judge_name": "Smt. L. Deepa",
+    "case_type": "OS",
+    "applicable_act": "Karnataka Land Revenue Act, 1964",
+    "petitioner_name": "Geetha Srinivas",
+    "respondent_name": "State of Karnataka",
+    "filing_date": "09/01/2023",
+    "current_status": "APPEALED",
+    "next_hearing_date": "18/08/2026",
+    "all_hearing_dates": [
+      "09/01/2023",
+      "22/03/2023",
+      "14/07/2023",
+      "20/11/2023",
+      "08/04/2024"
+    ],
+    "last_order_text": "Appeal admitted against attachment proceedings; interim stay granted on further coercive steps.",
+    "linked_cases": [],
+    "respondent_aliases": [],
+    "petitioner_aliases": [
+      "Geetha S"
+    ],
+    "district": "Mandya",
+    "state": "Karnataka"
+  },
+  {
+    "cnr_number": "KA-UD-01-000450-2020",
+    "court_name": "District Court",
+    "court_complex": "Udupi District Court",
+    "judge_name": "Sri. K. S. Shetty",
+    "case_type": "OS",
+    "applicable_act": "Transfer of Property Act, 1882",
+    "petitioner_name": "HDFC Ltd",
+    "respondent_name": "Prakash Shetty",
+    "filing_date": "18/12/2020",
+    "current_status": "PENDING",
+    "next_hearing_date": "05/09/2026",
+    "all_hearing_dates": [
+      "18/12/2020",
+      "10/03/2021",
+      "29/06/2021",
+      "17/11/2021",
+      "09/05/2022",
+      "12/10/2022",
+      "03/04/2023",
+      "14/09/2023",
+      "20/02/2024",
+      "19/07/2024",
+      "11/01/2025",
+      "08/06/2025",
+      "10/12/2025"
+    ],
+    "last_order_text": "Court recorded mortgage and directed borrower to file statement; no injunction on sale noted but charge subsists.",
+    "linked_cases": [],
+    "respondent_aliases": [
+      "Prakash S"
+    ],
+    "petitioner_aliases": [],
+    "district": "Udupi",
+    "state": "Karnataka"
+  },
+  {
+    "cnr_number": "KA-BG-01-000555-2024",
+    "court_name": "City Civil Court",
+    "court_complex": "Bengaluru City Civil Court Complex",
+    "judge_name": "Hon'ble Sri. S. Narayan",
+    "case_type": "IA",
+    "applicable_act": "Code of Civil Procedure, 1908",
+    "petitioner_name": "Venkatesh Murthy",
+    "respondent_name": "Suresh Kumar",
+    "filing_date": "02/04/2024",
+    "current_status": "DISPOSED",
+    "next_hearing_date": "",
+    "all_hearing_dates": [
+      "02/04/2024",
+      "15/05/2024",
+      "29/08/2024",
+      "12/01/2025",
+      "07/10/2025"
+    ],
+    "last_order_text": "IA disposed; no further restraint on transfer recorded in this application.",
+    "linked_cases": [
+      "KA-BG-01-000123-2023"
+    ],
+    "respondent_aliases": [
+      "Suresh"
+    ],
+    "petitioner_aliases": [
+      "Venkatesh"
+    ],
+    "district": "Bengaluru Urban",
+    "state": "Karnataka"
+  },
+  {
+    "cnr_number": "KA-DW-01-000910-2025",
+    "court_name": "Civil Judge Court",
+    "court_complex": "Dharwad Court Complex",
+    "judge_name": "Smt. V. Kulkarni",
+    "case_type": "OS",
+    "applicable_act": "Karnataka Stamp Act, 1957",
+    "petitioner_name": "State of Karnataka",
+    "respondent_name": "Anand Reddy",
+    "filing_date": "15/01/2025",
+    "current_status": "PENDING",
+    "next_hearing_date": "12/08/2026",
+    "all_hearing_dates": [
+      "15/01/2025",
+      "03/04/2025"
+    ],
+    "last_order_text": "Court directed status quo regarding possession of schedule property pending valuation dispute.",
+    "linked_cases": [],
+    "respondent_aliases": [
+      "Anand R"
+    ],
+    "petitioner_aliases": [],
+    "district": "Dharwad",
+    "state": "Karnataka"
+  }
+]

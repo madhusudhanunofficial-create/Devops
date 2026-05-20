@@ -1,0 +1,50 @@
+{
+  "act": "Hindu Succession Act, 1956 (as amended 2005)",
+  "class_I_heirs": [
+    "son",
+    "daughter",
+    "widow",
+    "mother",
+    "son of predeceased son",
+    "daughter of predeceased son",
+    "widow of predeceased son",
+    "son of predeceased daughter",
+    "daughter of predeceased daughter",
+    "widow of predeceased son of a predeceased son"
+  ],
+  "class_II_heirs_order": [
+    {
+      "entry": 1,
+      "heirs": [
+        "father"
+      ]
+    },
+    {
+      "entry": 2,
+      "heirs": [
+        "brother",
+        "sister",
+        "son's daughter's son",
+        "son's daughter's daughter"
+      ]
+    },
+    {
+      "entry": 3,
+      "heirs": [
+        "daughter's son's son",
+        "daughter's son's daughter",
+        "daughter's daughter's son",
+        "daughter's daughter's daughter"
+      ]
+    }
+  ],
+  "post_2005_amendment": {
+    "daughters_coparcenary": true,
+    "notes": "Daughter of a coparcener becomes a coparcener in her own right by birth with same rights and liabilities as a son."
+  },
+  "representation_rule": "If a Class I heir is deceased, their children take the share by representation.",
+  "consent_requirement": "All living Class I heirs must consent/sign for valid transfer when property devolved by intestate succession.",
+  "huf_rules": {
+    "undivided_share_risk": "If property is part of an HUF and partition is not proved, alienation without consent is high risk."
+  }
+}

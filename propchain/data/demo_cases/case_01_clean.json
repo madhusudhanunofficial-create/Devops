@@ -1,0 +1,95 @@
+{
+  "case_id": "case_01_clean",
+  "property_id": "KA-BE-124-3",
+  "extracted_fields": {
+    "seller_name": "Ramesh Gowda",
+    "buyer_name": "Demo Buyer",
+    "survey_number": "124/3",
+    "khata_number": "",
+    "property_area": "1200",
+    "property_area_unit": "sq ft",
+    "registration_date": "12/04/2024",
+    "district": "Bengaluru Urban",
+    "state": "Karnataka",
+    "registration_number": "REG-52445",
+    "property_schedule": "North: Road; South: Site 12; East: Site 14; West: Site 10",
+    "consideration_amount": "Rs. 65,00,000",
+    "document_type": "Sale Deed",
+    "raw_text": "",
+    "page_count": 12,
+    "extraction_method": "native_pdf"
+  },
+  "clauses": [],
+  "clause_flags": [],
+  "court_trail": {
+    "cases": [],
+    "total_cases": 0,
+    "pending_cases": 0,
+    "disposed_cases": 0,
+    "is_high_risk": false,
+    "court_trail_hash": "",
+    "searched_names": [
+      "Ramesh Gowda"
+    ]
+  },
+  "encumbrance": {
+    "property_found": true,
+    "mortgage_found": false,
+    "lender_name": "",
+    "loan_amount": 0,
+    "mortgage_date": "",
+    "discharge_found": false,
+    "discharge_date": "",
+    "lien_found": false,
+    "attachment_found": false,
+    "encumbrance_type": "NONE",
+    "encumbrance_summary": "No registered encumbrances found in mock CERSAI/SRO data.",
+    "encumbrance_risk_level": "LOW",
+    "undischarged_amount": 0
+  },
+  "family_tree": {
+    "heir_chain": [],
+    "missing_consent_signatures": [],
+    "undivided_huf_share": false,
+    "benami_suspect": false,
+    "disputed_partition": false,
+    "heirship_risk_level": "LOW",
+    "heirship_issues": []
+  },
+  "d3_tree": {
+    "name": "Late Gowda Narayana",
+    "status": "deceased",
+    "color": "grey",
+    "children": [
+      {
+        "name": "Ramesh Gowda",
+        "relation_to_parent": "son",
+        "status": "alive",
+        "color": "green",
+        "children": []
+      }
+    ]
+  },
+  "features": {
+    "litigation_count": 0,
+    "litigation_status": 0,
+    "encumbrance_type_encoded": 0,
+    "discharge_found": 1,
+    "ec_period_years": 35,
+    "heir_disputes": 0,
+    "missing_consent_count": 0,
+    "huf_undivided": 0,
+    "benami_indicator": 0,
+    "docs_missing_count": 0,
+    "sale_below_circle_rate_pct": 5,
+    "deed_age_years": 2,
+    "seller_name_match_confidence": 95,
+    "linked_cases_count": 0,
+    "llm_clause_flag_count": 0
+  },
+  "risk_score": {
+    "risk_score": 25,
+    "risk_level": "LOW"
+  },
+  "language": "eng_Latn"
+}

@@ -1,0 +1,113 @@
+{
+  "case_id": "case_05_undervaluation",
+  "property_id": "KA-DH-56-7",
+  "extracted_fields": {
+    "seller_name": "Anand Reddy",
+    "buyer_name": "Demo Buyer",
+    "survey_number": "56/7",
+    "khata_number": "",
+    "property_area": "1200",
+    "property_area_unit": "sq ft",
+    "registration_date": "12/04/2024",
+    "district": "Dharwad",
+    "state": "Karnataka",
+    "registration_number": "REG-16328",
+    "property_schedule": "North: Road; South: Site 12; East: Site 14; West: Site 10",
+    "consideration_amount": "Rs. 65,00,000",
+    "document_type": "Sale Deed",
+    "raw_text": "",
+    "page_count": 12,
+    "extraction_method": "native_pdf"
+  },
+  "clauses": [],
+  "clause_flags": [
+    {
+      "clause_id": "C002",
+      "risk_category": "UNDERVALUATION",
+      "risk_level": "MEDIUM",
+      "explanation": "The consideration appears materially below typical circle rates for the district. This can invite scrutiny and may signal undisclosed side payments.",
+      "applicable_law_section": "Section 47A, Karnataka Stamp Act, 1957",
+      "recommended_action": "Cross-check circle rate and obtain valuation guidance before proceeding."
+    }
+  ],
+  "court_trail": {
+    "cases": [],
+    "total_cases": 0,
+    "pending_cases": 0,
+    "disposed_cases": 0,
+    "is_high_risk": false,
+    "court_trail_hash": "",
+    "searched_names": [
+      "Anand Reddy"
+    ]
+  },
+  "encumbrance": {
+    "property_found": true,
+    "mortgage_found": false,
+    "lender_name": "Karnataka Bank",
+    "loan_amount": 850000,
+    "mortgage_date": "03-02-2021",
+    "discharge_found": true,
+    "discharge_date": "11-07-2023",
+    "lien_found": true,
+    "attachment_found": false,
+    "encumbrance_type": "LIEN",
+    "encumbrance_summary": "Past lien/loan with Karnataka Bank discharged on 11-07-2023; verify updated EC reflects discharge.",
+    "encumbrance_risk_level": "MEDIUM",
+    "undischarged_amount": 0
+  },
+  "family_tree": {
+    "heir_chain": [],
+    "missing_consent_signatures": [],
+    "undivided_huf_share": false,
+    "benami_suspect": false,
+    "disputed_partition": false,
+    "heirship_risk_level": "LOW",
+    "heirship_issues": []
+  },
+  "d3_tree": {
+    "name": "Late Raghava Reddy",
+    "status": "deceased",
+    "color": "grey",
+    "children": [
+      {
+        "name": "Anand Reddy",
+        "relation_to_parent": "son",
+        "status": "alive",
+        "color": "green",
+        "children": [
+          {
+            "name": "Swathi Reddy",
+            "relation_to_parent": "wife",
+            "status": "alive",
+            "color": "green",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "features": {
+    "litigation_count": 0,
+    "litigation_status": 0,
+    "encumbrance_type_encoded": 2,
+    "discharge_found": 1,
+    "ec_period_years": 18,
+    "heir_disputes": 0,
+    "missing_consent_count": 0,
+    "huf_undivided": 0,
+    "benami_indicator": 0,
+    "docs_missing_count": 2,
+    "sale_below_circle_rate_pct": 28,
+    "deed_age_years": 9,
+    "seller_name_match_confidence": 80,
+    "linked_cases_count": 1,
+    "llm_clause_flag_count": 1
+  },
+  "risk_score": {
+    "risk_score": 82,
+    "risk_level": "HIGH",
+    "recommended_action": "High risk (82%): reconcile consideration with guidance value or stamp-adjuster findings, monitor pending revenue or stamp scrutiny, and delay registration until counsel clears valuation and encumbrance issues."
+  },
+  "language": "eng_Latn"
+}

@@ -1,0 +1,116 @@
+[
+  {
+    "survey_number": "124/3",
+    "district": "Bengaluru Urban",
+    "state": "Karnataka",
+    "owner_name": "Ramesh Gowda",
+    "khata_number": "KTH-7781",
+    "encumbrance_type": "NONE",
+    "mortgage": null
+  },
+  {
+    "survey_number": "48/2A",
+    "district": "Bengaluru Urban",
+    "state": "Karnataka",
+    "owner_name": "Venkatesh Murthy",
+    "khata_number": "KTH-2210",
+    "encumbrance_type": "NONE",
+    "mortgage": null
+  },
+  {
+    "survey_number": "78/1",
+    "district": "Mysuru",
+    "state": "Karnataka",
+    "owner_name": "Lakshmi Devi",
+    "khata_number": "MY-KH-1099",
+    "encumbrance_type": "MORTGAGE",
+    "mortgage": {
+      "lender_name": "State Bank of India",
+      "loan_amount": 3200000,
+      "mortgage_date": "12/09/2019",
+      "discharge_found": false,
+      "discharge_date": ""
+    }
+  },
+  {
+    "survey_number": "33/4B",
+    "district": "Tumakuru",
+    "state": "Karnataka",
+    "owner_name": "Suresh Kumar",
+    "khata_number": "TMK-4401",
+    "encumbrance_type": "NONE",
+    "mortgage": null
+  },
+  {
+    "survey_number": "56/7",
+    "district": "Dharwad",
+    "state": "Karnataka",
+    "owner_name": "Anand Reddy",
+    "khata_number": "DWD-8822",
+    "encumbrance_type": "LIEN",
+    "mortgage": {
+      "lender_name": "Karnataka Bank",
+      "loan_amount": 850000,
+      "mortgage_date": "03-02-2021",
+      "discharge_found": true,
+      "discharge_date": "11-07-2023"
+    }
+  },
+  {
+    "survey_number": "12/9",
+    "district": "Mandya",
+    "state": "Karnataka",
+    "owner_name": "Geetha Srinivas",
+    "khata_number": "MDY-0102",
+    "encumbrance_type": "ATTACHMENT",
+    "mortgage": null
+  },
+  {
+    "survey_number": "201/5",
+    "district": "Udupi",
+    "state": "Karnataka",
+    "owner_name": "Prakash Shetty",
+    "khata_number": "UDP-778",
+    "encumbrance_type": "MORTGAGE",
+    "mortgage": {
+      "lender_name": "HDFC Ltd",
+      "loan_amount": 5400000,
+      "mortgage_date": "18.05.2020",
+      "discharge_found": false,
+      "discharge_date": ""
+    }
+  },
+  {
+    "survey_number": "9/1",
+    "district": "Belagavi",
+    "state": "Karnataka",
+    "owner_name": "Mahantesh Patil",
+    "khata_number": "BLG-991",
+    "encumbrance_type": "NONE",
+    "mortgage": null
+  },
+  {
+    "survey_number": "67/3",
+    "district": "Ballari",
+    "state": "Karnataka",
+    "owner_name": "Shivappa",
+    "khata_number": "BAL-771",
+    "encumbrance_type": "MULTIPLE",
+    "mortgage": {
+      "lender_name": "Canara Bank",
+      "loan_amount": 1250000,
+      "mortgage_date": "22/08/2018",
+      "discharge_found": false,
+      "discharge_date": ""
+    }
+  },
+  {
+    "survey_number": "144/2",
+    "district": "Shivamogga",
+    "state": "Karnataka",
+    "owner_name": "Nagaraj",
+    "khata_number": "SMG-221",
+    "encumbrance_type": "NONE",
+    "mortgage": null
+  }
+]

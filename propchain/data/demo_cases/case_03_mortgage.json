@@ -1,0 +1,104 @@
+{
+  "case_id": "case_03_mortgage",
+  "property_id": "KA-MY-78-1",
+  "extracted_fields": {
+    "seller_name": "Lakshmi Devi",
+    "buyer_name": "Demo Buyer",
+    "survey_number": "78/1",
+    "khata_number": "",
+    "property_area": "1200",
+    "property_area_unit": "sq ft",
+    "registration_date": "12/04/2024",
+    "district": "Mysuru",
+    "state": "Karnataka",
+    "registration_number": "REG-61750",
+    "property_schedule": "North: Road; South: Site 12; East: Site 14; West: Site 10",
+    "consideration_amount": "Rs. 65,00,000",
+    "document_type": "Sale Deed",
+    "raw_text": "",
+    "page_count": 12,
+    "extraction_method": "native_pdf"
+  },
+  "clauses": [],
+  "clause_flags": [],
+  "court_trail": {
+    "cases": [],
+    "total_cases": 0,
+    "pending_cases": 0,
+    "disposed_cases": 0,
+    "is_high_risk": false,
+    "court_trail_hash": "",
+    "searched_names": [
+      "Lakshmi Devi"
+    ]
+  },
+  "encumbrance": {
+    "property_found": true,
+    "mortgage_found": true,
+    "lender_name": "State Bank of India",
+    "loan_amount": 3200000,
+    "mortgage_date": "12/09/2019",
+    "discharge_found": false,
+    "discharge_date": "",
+    "lien_found": false,
+    "attachment_found": false,
+    "encumbrance_type": "MORTGAGE",
+    "encumbrance_summary": "Active mortgage with State Bank of India dated 12/09/2019 with no discharge recorded.",
+    "encumbrance_risk_level": "HIGH",
+    "undischarged_amount": 3200000
+  },
+  "family_tree": {
+    "heir_chain": [],
+    "missing_consent_signatures": [],
+    "undivided_huf_share": false,
+    "benami_suspect": false,
+    "disputed_partition": false,
+    "heirship_risk_level": "LOW",
+    "heirship_issues": []
+  },
+  "d3_tree": {
+    "name": "Late Srinivas Rao",
+    "status": "deceased",
+    "color": "grey",
+    "children": [
+      {
+        "name": "Lakshmi Devi",
+        "relation_to_parent": "daughter",
+        "status": "alive",
+        "color": "green",
+        "children": [
+          {
+            "name": "Raghav Rao",
+            "relation_to_parent": "son",
+            "status": "alive",
+            "color": "green",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "features": {
+    "litigation_count": 0,
+    "litigation_status": 0,
+    "encumbrance_type_encoded": 1,
+    "discharge_found": 0,
+    "ec_period_years": 22,
+    "heir_disputes": 0,
+    "missing_consent_count": 0,
+    "huf_undivided": 0,
+    "benami_indicator": 0,
+    "docs_missing_count": 1,
+    "sale_below_circle_rate_pct": 12,
+    "deed_age_years": 6,
+    "seller_name_match_confidence": 88,
+    "linked_cases_count": 0,
+    "llm_clause_flag_count": 2
+  },
+  "risk_score": {
+    "risk_score": 47,
+    "risk_level": "MEDIUM",
+    "recommended_action": "Medium risk (47%): obtain a registered mortgage discharge or lender NOC from State Bank of India, take a fresh encumbrance certificate after release, and avoid releasing full consideration until the charge is cleared on record."
+  },
+  "language": "eng_Latn"
+}

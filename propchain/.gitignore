@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+*.pkl
+node_modules/
+dist/
+.next/
+*.log
+/tmp/propchain/
+mongodb_data/
+*.DS_Store
+.venv/
+venv/
+propchain_risk_model.pkl
+label_encoder.pkl
+

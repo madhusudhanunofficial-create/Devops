@@ -1,0 +1,140 @@
+{
+  "case_id": "case_02_litigation",
+  "property_id": "KA-BE-48-2A",
+  "extracted_fields": {
+    "seller_name": "Venkatesh Murthy",
+    "buyer_name": "Demo Buyer",
+    "survey_number": "48/2A",
+    "khata_number": "",
+    "property_area": "1200",
+    "property_area_unit": "sq ft",
+    "registration_date": "12/04/2024",
+    "district": "Bengaluru Urban",
+    "state": "Karnataka",
+    "registration_number": "REG-29772",
+    "property_schedule": "North: Road; South: Site 12; East: Site 14; West: Site 10",
+    "consideration_amount": "Rs. 65,00,000",
+    "document_type": "Sale Deed",
+    "raw_text": "",
+    "page_count": 12,
+    "extraction_method": "native_pdf"
+  },
+  "clauses": [],
+  "clause_flags": [
+    {
+      "clause_id": "C004",
+      "risk_category": "UNDISCLOSED_PRIOR",
+      "risk_level": "MEDIUM",
+      "explanation": "The deed references a prior agreement not reflected in the disclosed chain of title. This can indicate an undisclosed competing claim.",
+      "applicable_law_section": "Section 54, Transfer of Property Act, 1882",
+      "recommended_action": "Demand full chain-of-title documents and verify prior transaction registration."
+    }
+  ],
+  "court_trail": {
+    "cases": [
+      {
+        "cnr_number": "KA-BG-01-000123-2023",
+        "court_name": "City Civil Court",
+        "court_complex": "Bengaluru City Civil Court Complex",
+        "judge_name": "Hon'ble Sri. S. Narayan",
+        "case_type": "OS",
+        "applicable_act": "Specific Relief Act, 1963",
+        "petitioner_name": "Venkatesh Murthy",
+        "respondent_name": "Suresh Kumar",
+        "filing_date": "14/03/2023",
+        "current_status": "DISPOSED",
+        "next_hearing_date": "",
+        "all_hearing_dates": [
+          "14/03/2023",
+          "10/07/2023",
+          "02/12/2023"
+        ],
+        "hearing_count": 3,
+        "last_order_text": "Suit dismissed as compromised; parties recorded no restraint on alienation of the schedule property.",
+        "last_order_summary": "Matter disposed without a restraint on sale; verify final orders and chain of title.",
+        "linked_cases": [
+          "KA-BG-01-000555-2024"
+        ],
+        "is_property_related": true,
+        "has_interim_injunction": false
+      }
+    ],
+    "total_cases": 1,
+    "pending_cases": 0,
+    "disposed_cases": 1,
+    "is_high_risk": false,
+    "court_trail_hash": "",
+    "searched_names": [
+      "Venkatesh Murthy"
+    ]
+  },
+  "encumbrance": {
+    "property_found": true,
+    "mortgage_found": false,
+    "lender_name": "",
+    "loan_amount": 0,
+    "mortgage_date": "",
+    "discharge_found": false,
+    "discharge_date": "",
+    "lien_found": false,
+    "attachment_found": false,
+    "encumbrance_type": "NONE",
+    "encumbrance_summary": "No registered encumbrances found in mock CERSAI/SRO data.",
+    "encumbrance_risk_level": "LOW",
+    "undischarged_amount": 0
+  },
+  "family_tree": {
+    "heir_chain": [],
+    "missing_consent_signatures": [],
+    "undivided_huf_share": false,
+    "benami_suspect": false,
+    "disputed_partition": false,
+    "heirship_risk_level": "LOW",
+    "heirship_issues": []
+  },
+  "d3_tree": {
+    "name": "Late Murthy Iyer",
+    "status": "deceased",
+    "color": "grey",
+    "children": [
+      {
+        "name": "Venkatesh Murthy",
+        "relation_to_parent": "son",
+        "status": "alive",
+        "color": "green",
+        "children": [
+          {
+            "name": "Padma Murthy",
+            "relation_to_parent": "wife",
+            "status": "alive",
+            "color": "green",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "features": {
+    "litigation_count": 1,
+    "litigation_status": 1,
+    "encumbrance_type_encoded": 0,
+    "discharge_found": 1,
+    "ec_period_years": 30,
+    "heir_disputes": 0,
+    "missing_consent_count": 0,
+    "huf_undivided": 0,
+    "benami_indicator": 0,
+    "docs_missing_count": 1,
+    "sale_below_circle_rate_pct": 8,
+    "deed_age_years": 1,
+    "seller_name_match_confidence": 90,
+    "linked_cases_count": 1,
+    "llm_clause_flag_count": 1
+  },
+  "risk_score": {
+    "risk_score": 43,
+    "risk_level": "MEDIUM",
+    "recommended_action": "Medium risk (43%): corroborate the prior civil record with certified orders, resolve the flagged clause on undisclosed prior agreements, then obtain written legal sign-off before registration."
+  },
+  "language": "eng_Latn"
+}

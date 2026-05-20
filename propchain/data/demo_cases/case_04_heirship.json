@@ -1,0 +1,120 @@
+{
+  "case_id": "case_04_heirship",
+  "property_id": "KA-TU-33-4B",
+  "extracted_fields": {
+    "seller_name": "Suresh Kumar",
+    "buyer_name": "Demo Buyer",
+    "survey_number": "33/4B",
+    "khata_number": "",
+    "property_area": "1200",
+    "property_area_unit": "sq ft",
+    "registration_date": "12/04/2024",
+    "district": "Tumakuru",
+    "state": "Karnataka",
+    "registration_number": "REG-95319",
+    "property_schedule": "North: Road; South: Site 12; East: Site 14; West: Site 10",
+    "consideration_amount": "Rs. 65,00,000",
+    "document_type": "Sale Deed",
+    "raw_text": "",
+    "page_count": 12,
+    "extraction_method": "native_pdf"
+  },
+  "clauses": [],
+  "clause_flags": [],
+  "court_trail": {
+    "cases": [],
+    "total_cases": 0,
+    "pending_cases": 0,
+    "disposed_cases": 0,
+    "is_high_risk": false,
+    "court_trail_hash": "",
+    "searched_names": [
+      "Suresh Kumar"
+    ]
+  },
+  "encumbrance": {
+    "property_found": true,
+    "mortgage_found": false,
+    "lender_name": "",
+    "loan_amount": 0,
+    "mortgage_date": "",
+    "discharge_found": false,
+    "discharge_date": "",
+    "lien_found": false,
+    "attachment_found": false,
+    "encumbrance_type": "NONE",
+    "encumbrance_summary": "No registered encumbrances found in mock CERSAI/SRO data.",
+    "encumbrance_risk_level": "LOW",
+    "undischarged_amount": 0
+  },
+  "family_tree": {
+    "heir_chain": [
+      "Late Kumaraswamy (deceased)",
+      "Meera Kumaraswamy (widow, Class I heir)",
+      "Suresh Kumar (son, executing transfer)",
+      "Priya Suresh (daughter, Class I heir — consent missing)"
+    ],
+    "missing_consent_signatures": [
+      "Priya Suresh"
+    ],
+    "undivided_huf_share": true,
+    "benami_suspect": false,
+    "disputed_partition": true,
+    "heirship_risk_level": "HIGH",
+    "heirship_issues": [
+      "Daughter coparcenary share (post-2005) appears unaddressed in transfer.",
+      "Living Class I heir signature missing from deed: Priya Suresh."
+    ]
+  },
+  "d3_tree": {
+    "name": "Late Kumaraswamy",
+    "status": "deceased",
+    "color": "grey",
+    "children": [
+      {
+        "name": "Meera Kumaraswamy",
+        "relation_to_parent": "wife",
+        "status": "alive",
+        "color": "green",
+        "children": []
+      },
+      {
+        "name": "Suresh Kumar",
+        "relation_to_parent": "son",
+        "status": "alive",
+        "color": "green",
+        "children": []
+      },
+      {
+        "name": "Priya Suresh",
+        "relation_to_parent": "daughter",
+        "status": "disputed",
+        "color": "red",
+        "children": []
+      }
+    ]
+  },
+  "features": {
+    "litigation_count": 1,
+    "litigation_status": 2,
+    "encumbrance_type_encoded": 0,
+    "discharge_found": 1,
+    "ec_period_years": 30,
+    "heir_disputes": 1,
+    "missing_consent_count": 1,
+    "huf_undivided": 1,
+    "benami_indicator": 0,
+    "docs_missing_count": 1,
+    "sale_below_circle_rate_pct": 10,
+    "deed_age_years": 12,
+    "seller_name_match_confidence": 84,
+    "linked_cases_count": 0,
+    "llm_clause_flag_count": 3
+  },
+  "risk_score": {
+    "risk_score": 78,
+    "risk_level": "HIGH",
+    "recommended_action": "High risk (78%): obtain executed consent or a registered partition from all Class I heirs (including Priya Suresh), address the pending partition suit with counsel, and re-run verification before registration."
+  },
+  "language": "eng_Latn"
+}
